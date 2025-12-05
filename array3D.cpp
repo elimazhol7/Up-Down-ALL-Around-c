@@ -5,7 +5,7 @@ int Array3D::index(int i, int j, int k) const {
     return i * (yDim * zDim) + j * zDim + k;
 }
 
-Array3D::Array3D() : xDim(0), yDim(0), zDim(0) {}
+Array3D::Array3D() : xDim(0), yDim(0), zDim(0), data() {}
 
 Array3D::Array3D(int X) : xDim(X), yDim(1), zDim(1), data(X) {}
 
