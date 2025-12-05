@@ -1,0 +1,10 @@
+Elima Zholdubaeva
+CSC122
+
+Activity: Up, Down, ALL Around!
+Level: 6
+
+Program Description:
+
+This project implements a flexible multi-dimensional array class that can 
+represent 0D, 1D, 2D, or 3D arrays using a single unified structure.
